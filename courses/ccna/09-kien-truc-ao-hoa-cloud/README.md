@@ -1,29 +1,26 @@
-<!--
-  TEMPLATE 04 · Một chuyên đề (đặt tại: courses/{ten-khoa}/{01-ten-chuyen-de}/README.md)
--->
-
 <img src="../../../assets/status-doing.svg" width="80" align="right" alt="">
 
-# {01} · {Tên chuyên đề}
+# 09 · Kiến trúc, ảo hoá & Cloud
 
-![](https://img.shields.io/badge/khoá-{Tên_khoá}-5BAA6A?style=flat-square)
-![](https://img.shields.io/badge/trạng_thái-{đang_học}-FFD84D?style=flat-square&labelColor=2F6B3F)
+![](https://img.shields.io/badge/khoá-CCNA-5BAA6A?style=flat-square)
+![](https://img.shields.io/badge/Jeremy's_IT_Lab-ngày_52--54-FFD84D?style=flat-square&labelColor=2F6B3F)
 
 > [!TIP]
+> **Nội dung:** Kiến trúc LAN/WAN, ảo hoá & cloud, container, VRF.
+>
 > **Tóm tắt trong 3 câu:** {…}
 
 ## Bài viết của mình
 
-<!-- Tài liệu học thuật viết lại theo template 05. -->
 | Bài | Nội dung | Cập nhật |
 |---|---|---|
-| [{Tên bài}]({bai-viet-chu-de}.md) | {…} | {ngày} |
+| {Tên bài} | {…} | {ngày} |
 
 ## Tài liệu · `docs/`
 
 | Tài liệu | Nguồn | Ghi chú |
 |---|---|---|
-| [{Tên slide / PDF}](docs/{ten-file}.pdf) | {Trường / tác giả} | {…} |
+| {Tên slide / PDF} | {Trường / tác giả} | {…} |
 
 ## Sách · `books/`
 
@@ -36,14 +33,14 @@
 
 | Link | Loại | Vì sao đáng xem |
 |---|---|---|
-| [{Tiêu đề}]({link}) | {Video / Bài viết / Tài liệu} | {…} |
+| [Jeremy's IT Lab – Free CCNA](https://www.youtube.com/playlist?list=PLxbwE86jKRgMpuZuLBivzlM8s2Dk5lXBQ) | Video | Ngày 52–54 của khoá |
 
 ## Lab · `labs/`
 
 <!-- Xoá mục này nếu chuyên đề không có lab. -->
-| Lab | Mục tiêu | File | Trạng thái |
-|---|---|---|---|
-| {Tên lab} | {…} | [labs/{…}](labs/{…}) | <img src="../../../assets/status-done.svg" width="20" alt="Xong"> |
+| Lab | Mục tiêu | File |
+|---|---|---|
+| {Tên lab} | {…} | {labs/…} |
 
 ## Còn thắc mắc
 
@@ -53,5 +50,5 @@
 
 <p align="center">
   <img src="../../../assets/duck-footer.svg" width="360" alt=""><br>
-  <sub>Duck Course · {Tên} · {năm}</sub>
+  <sub>Duck Course · Đỗ Duy Đức · 2026</sub>
 </p>

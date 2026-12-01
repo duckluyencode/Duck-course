@@ -1,109 +1,84 @@
-<!--
-  TEMPLATE 01 · README chính (đặt tại: README.md ở gốc repo)
-  - Thay mọi chỗ {…} bằng thông tin của bạn, xoá các khối ghi chú này khi xong.
-  - Sửa chữ trong banner: mở assets/duck-banner.svg, tìm {Tên của bạn}.
--->
-
 <p align="center">
-  <img src="assets/duck-banner.svg" alt="{Tên của bạn} · Duck Course" width="100%">
+  <img src="assets/duck-banner.svg" alt="Duck Pond Lab · Đỗ Duy Đức" width="100%">
 </p>
 
 <p align="center">
-  <a href="{https://link-website-cua-ban}"><img src="https://img.shields.io/badge/Personal_Website-ghé_thăm-5BAA6A?style=for-the-badge&labelColor=2F6B3F" alt="Personal website"></a>
-  <a href="mailto:{email}"><img src="https://img.shields.io/badge/Email-liên_hệ-FFD84D?style=for-the-badge&labelColor=2F6B3F" alt="Email"></a>
   <a href="{https://linkedin.com/in/...}"><img src="https://img.shields.io/badge/LinkedIn-kết_nối-8CCB8F?style=for-the-badge&labelColor=2F6B3F" alt="LinkedIn"></a>
-  <a href="{link-file-CV.pdf}"><img src="https://img.shields.io/badge/CV-tải_về-F59A3C?style=for-the-badge&labelColor=2F6B3F" alt="CV"></a>
 </p>
 
-## Xin chào, mình là {Tên}
+## Xin chào, mình là Đỗ Duy Đức
 
 <img src="assets/status-done.svg" width="96" align="right" alt="">
 
-<!-- 2–3 câu: bạn là ai, học gì, đang hướng tới lĩnh vực hay vị trí nào. -->
-{Giới thiệu ngắn về bản thân.}
+Mình là Đỗ Duy Đức, sinh viên K19 ngành Mạng máy tính & Truyền thông dữ liệu tại UIT – ĐHQG-HCM. Mình đang xây nền cho con đường hạ tầng, mạng máy tính, điện toán đám mây. Repo này lưu những gì mình đã học, tài liệu tóm tắt nội dung, các project có sự đóng góp của mình.
 
-| | |
-|---|---|
-| **Ngành · Trường** | {…} |
-| **Định hướng** | {…} |
-| **Đang học** | {…} |
-| **Nơi sống** | {…} |
+- **Ngành · Trường:** Mạng máy tính & Truyền thông dữ liệu · UIT – ĐHQG-HCM (K19)
+- **Định hướng:** Hướng tới Cloud / System Infrastructure
+- **Lộ trình:** Intern NOC → System Administrator / Network Engineer → Cloud Engineer → Senior Cloud / Infrastructure Engineer → Cloud / Infrastructure Architect
 
-## Kỹ năng
+## Bản đồ kiến thức
 
-<!-- Chỉ ghi kỹ năng có minh chứng trong repo. Một nhóm một dòng, huy hiệu dạng flat-square, nền xanh đậm. -->
-**{Nhóm 1, vd. Mạng máy tính}** &nbsp;
-![](https://img.shields.io/badge/{Kỹ_năng_1}-2F6B3F?style=flat-square)
-![](https://img.shields.io/badge/{Kỹ_năng_2}-2F6B3F?style=flat-square)
+<!--
+  CÁCH SỬA MIND MAP
+  - Mỗi dòng là một ý. Thụt lề sâu hơn dòng trên = ý con của dòng trên.
+  - Thêm mảng mới: thêm một dòng thụt 4 dấu cách (ngang hàng với "CCNA").
+  - Thêm kiến thức vào một mảng: thêm một dòng thụt 6 dấu cách ngay dưới mảng đó.
+  - Dùng dấu cách, không dùng Tab. Tránh các ký tự ( ) [ ] { } trong nội dung.
+  - Xem trước trước khi push: dán đoạn script vào https://mermaid.live
+-->
+```mermaid
+%%{init: {'theme':'base','themeVariables':{'primaryColor':'#FFE680','primaryTextColor':'#3A2418','primaryBorderColor':'#6B4423','lineColor':'#5BAA6A','cScale0':'#FFE680','cScale1':'#C8E6C9','cScale2':'#FFF1A6','cScale3':'#A5D6A7','cScale4':'#FFD650'}}}%%
+mindmap
+  root((Duck Pond Lab))
+    CCNA
+      Nền tảng mạng
+      Ethernet & IPv4
+      Định tuyến & Subnetting
+      VLAN, STP & EtherChannel
+      Định tuyến động
+      TCP/UDP & IPv6
+      Dịch vụ IP
+      Bảo mật
+      Kiến trúc, ảo hoá & Cloud
+      Mạng không dây
+      Tự động hoá mạng
+      Mega Lab
+    OpenStack
+    Lập trình
+    Network Design
+    Linux
+```
 
-**{Nhóm 2, vd. Lập trình}** &nbsp;
-![](https://img.shields.io/badge/{Kỹ_năng_1}-5BAA6A?style=flat-square)
-![](https://img.shields.io/badge/{Kỹ_năng_2}-5BAA6A?style=flat-square)
-
-**{Nhóm 3, vd. Công cụ}** &nbsp;
-![](https://img.shields.io/badge/{Công_cụ_1}-8CCB8F?style=flat-square)
+Đi tới từng khoá: [CCNA](courses/ccna/) · [OpenStack](courses/openstack/) · [Lập trình](courses/lap-trinh/) · [Network Design](courses/network-design/) · [Linux](courses/linux/)
 
 ## Project nổi bật
 
-<!-- Tối đa 4 project. Ảnh bìa 16:9 đặt trong thư mục của project. -->
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="projects/{Project-1}/"><img src="projects/{Project-1}/docs/cover.png" alt="{Project 1}"></a>
-      <h3><a href="projects/{Project-1}/">{Project 1}</a></h3>
-      <p>{Một câu: giải quyết vấn đề gì.}</p>
-      <p><img src="https://img.shields.io/badge/{Công_nghệ}-5BAA6A?style=flat-square"> <img src="assets/status-done.svg" width="20" alt="Hoàn thành"></p>
-    </td>
-    <td width="50%" valign="top">
-      <a href="projects/{Project-2}/"><img src="projects/{Project-2}/docs/cover.png" alt="{Project 2}"></a>
-      <h3><a href="projects/{Project-2}/">{Project 2}</a></h3>
-      <p>{Một câu: giải quyết vấn đề gì.}</p>
-      <p><img src="https://img.shields.io/badge/{Công_nghệ}-5BAA6A?style=flat-square"> <img src="assets/status-doing.svg" width="20" alt="Đang làm"></p>
-    </td>
-  </tr>
-</table>
+<!-- Mỗi project: ảnh bìa 16:9 đặt tại projects/<TenProject>/docs/cover.png -->
+### [{TripFair}](projects/TripFair/)
+
+<a href="projects/TripFair/"><img src="projects/TripFair/docs/cover.png" alt="Ảnh bìa project" width="100%"></a>
+
+{Một câu: project giải quyết vấn đề gì.} &nbsp; ![](https://img.shields.io/badge/{Công_nghệ}-5BAA6A?style=flat-square)
 
 Xem tất cả: [projects/](projects/)
 
-## Đang học
+## Liên hệ
 
-| Khoá học | Chuyên đề hiện tại | Trạng thái |
-|---|---|---|
-| [{Tên khoá}](courses/{ten-khoa}/) | {…} | <img src="assets/status-doing.svg" width="20" alt="Đang học"> |
-
-Xem tất cả: [courses/](courses/)
-
-## Personal website
-
-<p align="center">
-  <a href="{https://link-website-cua-ban}"><img src="assets/website-preview.png" width="80%" alt="Ảnh chụp personal website"></a>
-</p>
-
-<!-- Chụp màn hình trang chủ website, lưu thành assets/website-preview.png -->
-{Một câu giới thiệu website.} → [{link-website}]({https://link-website-cua-ban})
+- **LinkedIn:** {link}
+- **CV theo vị trí:**
+  - Cloud Engineer: {link}
+  - System Engineer: {link}
+  - Infrastructure Engineer: {link}
 
 ## Bản đồ Duck Course
 
-| Thư mục | Nội dung |
-|---|---|
-| [courses/](courses/) | Bài học, tài liệu, sách, link học, lab theo từng khoá |
-| [projects/](projects/) | Project cá nhân: README, lý thuyết, thực hiện, report |
-| [personal-website/](personal-website/) | Thông tin về website cá nhân |
-
-<details>
-<summary>Ký hiệu trạng thái</summary>
-
-| | |
-|---|---|
-| <img src="assets/status-idea.svg" width="22"> | Ý tưởng · chưa bắt đầu |
-| <img src="assets/status-doing.svg" width="22"> | Đang làm · đang học |
-| <img src="assets/status-done.svg" width="22"> | Hoàn thành |
-
-</details>
+- [courses/](courses/): bài học, tài liệu, sách, link học, lab theo từng khoá
+- [projects/](projects/): project cá nhân gồm README, lý thuyết, thực hiện, report
+- [personal-website/](personal-website/): thông tin về website cá nhân
 
 ---
 
 <p align="center">
   <img src="assets/duck-footer.svg" width="360" alt=""><br>
-  <sub>Duck Course · {Tên} · {năm}</sub>
+  <sub>Duck Course · Đỗ Duy Đức · 2026</sub>
 </p>

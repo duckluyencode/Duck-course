@@ -56,5 +56,5 @@
 
 <p align="center">
   <img src="../assets/duck-footer.svg" width="360" alt=""><br>
-  <sub>Duck Course · {Tên} · {năm}</sub>
+  <sub>Duck Course · Đỗ Duy Đức · 2026</sub>
 </p>

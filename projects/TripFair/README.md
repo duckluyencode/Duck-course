@@ -1,23 +1,15 @@
-<!--
-  TEMPLATE 07 · Một project (đặt tại: projects/{TenProject}/README.md, vd. projects/TripFair/README.md)
-  Nhà tuyển dụng thường đọc 30 giây đầu: ảnh, một câu mô tả, link demo, vai trò. Giữ phần đó gọn ở đầu trang.
--->
-
+<!-- Đổi tên thư mục TripFair thành tên riêng của project. -->
 <p align="center">
   <img src="docs/cover.png" alt="{Tên project}" width="100%">
 </p>
 
 # {Tên project}
 
-<img src="../../assets/status-doing.svg" width="80" align="right" alt="">
+<img src="../../assets/sticker-kinh-ram.svg" width="80" align="right" alt="">
 
 > **{Một câu: project giải quyết vấn đề gì, cho ai.}**
-
-![](https://img.shields.io/badge/trạng_thái-{đang_làm}-FFD84D?style=flat-square&labelColor=2F6B3F)
-![](https://img.shields.io/badge/thời_gian-{mm%2Fyyyy}-8CCB8F?style=flat-square&labelColor=2F6B3F)
-![](https://img.shields.io/badge/vai_trò-{Vai_trò}-5BAA6A?style=flat-square)
-
-[**Demo**]({link-demo}) · [**Report**](report/{ten-bao-cao}.pdf) · [**Video**]({link-video}) · [**Lý thuyết**](theory/)
+>
+> Project cá nhân, tự xây dựng.
 
 ## Vấn đề
 
@@ -26,7 +18,6 @@
 
 ## Giải pháp
 
-<!-- Ý tưởng chính và 3–5 tính năng nổi bật. -->
 {…}
 
 - **{Tính năng 1}:** {…}
@@ -53,19 +44,12 @@ flowchart LR
 |---|---|
 | {Frontend} | ![](https://img.shields.io/badge/{…}-2F6B3F?style=flat-square) |
 | {Backend} | ![](https://img.shields.io/badge/{…}-5BAA6A?style=flat-square) |
-| {Khác} | ![](https://img.shields.io/badge/{…}-8CCB8F?style=flat-square) |
-
-## Vai trò của mình
-
-<!-- Quan trọng với project nhóm: bạn làm phần nào, quyết định gì. -->
-- {…}
 
 ## Cơ sở lý thuyết
 
-<!-- Tóm tắt 2–3 dòng, chi tiết để trong theory/. -->
 | Chủ đề | Tài liệu |
 |---|---|
-| {Chủ đề lý thuyết} | [theory/{…}.md](theory/{…}.md) |
+| {Chủ đề lý thuyết} | [theory/](theory/) |
 
 ## Thực hiện
 
@@ -89,14 +73,12 @@ flowchart LR
 
 | Tài liệu | Mô tả |
 |---|---|
-| [{Báo cáo}](report/{…}.pdf) | {Báo cáo cuối kỳ / đồ án} |
-| [{Slide}](report/{…}.pdf) | {Slide thuyết trình} |
+| {Báo cáo} | {…} |
 
 ## Kết quả và bài học
 
-- **Kết quả:** {số liệu, điểm, phản hồi}
+- **Kết quả:** {…}
 - **Mình học được:** {…}
-- **Nếu làm lại:** {…}
 
 ## Hướng phát triển
 
@@ -106,5 +88,5 @@ flowchart LR
 
 <p align="center">
   <img src="../../assets/duck-footer.svg" width="360" alt=""><br>
-  <sub>Duck Course · {Tên} · {năm}</sub>
+  <sub>Duck Course · Đỗ Duy Đức · 2026</sub>
 </p>
