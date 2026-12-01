@@ -29,13 +29,11 @@
 
 ![](https://img.shields.io/badge/{Công_nghệ_1}-2F6B3F?style=flat-square)
 ![](https://img.shields.io/badge/{Công_nghệ_2}-5BAA6A?style=flat-square)
-![](https://img.shields.io/badge/đăng_trên-{GitHub_Pages}-8CCB8F?style=flat-square&labelColor=2F6B3F)
+![](https://img.shields.io/badge/đăng_trên-GitHub_Pages-8CCB8F?style=flat-square&labelColor=2F6B3F)
 
 ## Mã nguồn
 
-<!-- Chọn một và xoá dòng còn lại. -->
-- Nằm ở nhánh [`personal-website`]({link-nhanh}) của repo này.
-- Nằm ở repo riêng [`{tai-khoan}.github.io`]({link-repo}).
+Website do mình tự thiết kế và viết code. Mã nguồn nằm ở nhánh [`personal-website`](https://github.com/duckluyencode/Duck-course/tree/personal-website) của repo này, đăng bằng GitHub Pages.
 
 ## Nhận diện
 
