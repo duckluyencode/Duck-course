@@ -27,7 +27,7 @@ Mình là Đỗ Duy Đức, sinh viên K19 ngành Mạng máy tính & Truyền t
   - Xem trước trước khi push: dán đoạn script vào https://mermaid.live
 -->
 ```mermaid
-%%{init: {'theme':'base','themeVariables':{'primaryColor':'#FFE680','primaryTextColor':'#3A2418','primaryBorderColor':'#6B4423','lineColor':'#5BAA6A','cScale0':'#FFE680','cScale1':'#C8E6C9','cScale2':'#FFF1A6','cScale3':'#A5D6A7','cScale4':'#FFD650'}}}%%
+%%{init: {'theme':'base','themeVariables':{'primaryColor':'#FFE680','primaryTextColor':'#3A2418','primaryBorderColor':'#6B4423','lineColor':'#5BAA6A','cScale0':'#FFE680','cScale1':'#C8E6C9','cScale2':'#FFF1A6','cScale3':'#A5D6A7','cScale4':'#FFD650','cScale5':'#C5E1A5','cScale6':'#FFE680','cScale7':'#A5D6A7','cScale8':'#FFF1A6','cScale9':'#C8E6C9','cScale10':'#FFD650','cScale11':'#DCEDC8'}}}%%
 mindmap
   root((Duck Pond Lab))
     CCNA
