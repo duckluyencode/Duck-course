@@ -9,7 +9,7 @@ Các project cá nhân, do mình tự xây dựng.
 
 | Project | Mô tả | Công nghệ |
 |---|---|---|
-| [{TripFair}](TripFair/) | {Một câu mô tả.} | ![](https://img.shields.io/badge/{Công_nghệ}-2F6B3F?style=flat-square) |
+| [Tripzy](Tripzy/) | {Một câu mô tả.} | ![](https://img.shields.io/badge/Android-Kotlin_·_Compose-2F6B3F?style=flat-square) |
 
 ## Cấu trúc một project
 

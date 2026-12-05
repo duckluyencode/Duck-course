@@ -54,11 +54,11 @@ mindmap
 ## Project nổi bật
 
 <!-- Mỗi project: ảnh bìa 16:9 đặt tại projects/<TenProject>/docs/cover.png -->
-### [{TripFair}](projects/TripFair/)
+### [Tripzy](projects/Tripzy/)
 
-<a href="projects/TripFair/"><img src="projects/TripFair/docs/cover.png" alt="Ảnh bìa project" width="100%"></a>
+<a href="projects/Tripzy/"><img src="projects/Tripzy/docs/cover.png" alt="Ảnh bìa Tripzy" width="100%"></a>
 
-{Một câu: project giải quyết vấn đề gì.} &nbsp; ![](https://img.shields.io/badge/{Công_nghệ}-5BAA6A?style=flat-square)
+{Một câu: project giải quyết vấn đề gì.} &nbsp; ![](https://img.shields.io/badge/Android-Kotlin_·_Compose-5BAA6A?style=flat-square)
 
 Xem tất cả: [projects/](projects/)
 

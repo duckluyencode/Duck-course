@@ -1,9 +1,8 @@
-<!-- Đổi tên thư mục TripFair thành tên riêng của project. -->
 <p align="center">
-  <img src="docs/cover.png" alt="{Tên project}" width="100%">
+  <img src="docs/cover.png" alt="Tripzy" width="100%">
 </p>
 
-# {Tên project}
+# Tripzy
 
 <img src="../../assets/sticker-kinh-ram.svg" width="80" align="right" alt="">
 
@@ -42,8 +41,10 @@ flowchart LR
 
 | Phần | Công nghệ |
 |---|---|
-| {Frontend} | ![](https://img.shields.io/badge/{…}-2F6B3F?style=flat-square) |
-| {Backend} | ![](https://img.shields.io/badge/{…}-5BAA6A?style=flat-square) |
+| Nền tảng | ![](https://img.shields.io/badge/Android-minSdk_26-2F6B3F?style=flat-square) |
+| Ngôn ngữ | ![](https://img.shields.io/badge/Kotlin-5BAA6A?style=flat-square) |
+| Giao diện | ![](https://img.shields.io/badge/Jetpack_Compose-Material_3-8CCB8F?style=flat-square&labelColor=2F6B3F) |
+| Build | ![](https://img.shields.io/badge/Gradle-Kotlin_DSL-2F6B3F?style=flat-square) |
 
 ## Cơ sở lý thuyết
 
@@ -54,19 +55,23 @@ flowchart LR
 ## Thực hiện
 
 ```
-{TenProject}/
+Tripzy/
 ├── README.md
 ├── theory/      ← cơ sở lý thuyết
-├── src/         ← mã nguồn
+├── src/         ← project Android (mở thư mục này bằng Android Studio)
+│   ├── app/     ← mã nguồn ứng dụng, package com.tripzy.app
+│   └── gradle/  ← Gradle wrapper, danh sách thư viện (libs.versions.toml)
 ├── report/      ← báo cáo
-└── docs/        ← ảnh, sơ đồ
+└── docs/        ← ảnh bìa cover.png, ảnh demo
 ```
 
 **Chạy thử:**
 
+Mở thư mục `src/` bằng Android Studio rồi bấm Run, hoặc build bằng dòng lệnh:
+
 ```bash
-{lệnh cài đặt}
-{lệnh chạy}
+cd projects/Tripzy/src
+./gradlew assembleDebug      # Windows: gradlew.bat assembleDebug
 ```
 
 ## Report
