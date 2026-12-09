@@ -3,6 +3,7 @@
 </p>
 
 <p align="center">
+  <a href="https://duckluyencode.github.io/Duck-course/"><img src="https://img.shields.io/badge/Personal_Website-ghé_thăm-5BAA6A?style=for-the-badge&labelColor=2F6B3F" alt="Personal website"></a>
   <a href="{https://linkedin.com/in/...}"><img src="https://img.shields.io/badge/LinkedIn-kết_nối-8CCB8F?style=for-the-badge&labelColor=2F6B3F" alt="LinkedIn"></a>
 </p>
 

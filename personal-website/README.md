@@ -6,29 +6,30 @@
 
 # Personal Website
 
-<a href="{https://link-website-cua-ban}"><img src="https://img.shields.io/badge/ghé_thăm-{ten-mien}-5BAA6A?style=for-the-badge&labelColor=2F6B3F" alt="Ghé thăm website"></a>
+<a href="https://duckluyencode.github.io/Duck-course/"><img src="https://img.shields.io/badge/ghé_thăm-duckluyencode.github.io%2FDuck--course-5BAA6A?style=for-the-badge&labelColor=2F6B3F" alt="Ghé thăm website"></a>
 
 > [!NOTE]
-> {Một câu: website dùng để làm gì (portfolio, blog, CV online…).}
+> Nhật ký công việc: mình là ai, đang học gì, đã làm gì, và cách liên hệ.
 
 <p align="center">
-  <a href="{https://link-website-cua-ban}"><img src="../assets/website-preview.png" width="90%" alt="Ảnh chụp trang chủ"></a>
+  <a href="https://duckluyencode.github.io/Duck-course/"><img src="../assets/website-preview.png" width="90%" alt="Ảnh chụp trang chủ"></a>
 </p>
 
 ## Các trang
 
 | Trang | Nội dung |
 |---|---|
-| {Trang chủ} | {Giới thiệu bản thân} |
-| {Projects} | {Danh sách project, lấy từ projects/} |
-| {Học tập} | {Khoá học và bài viết, lấy từ courses/} |
-| {CV} | {CV online + file PDF} |
-| {Liên hệ} | {Email, LinkedIn, GitHub} |
+| Mở đầu | Lời chào và lộ trình nghề nghiệp |
+| Đang học gì? | Các mảng kiến thức, link tới courses/ |
+| Đã làm được gì? | Project, mở đầu bằng Tripzy |
+| Có thành tích gì? | Bảng thành tích |
+| Hành trình tới giờ? | Các mốc chính |
+| Ở đâu, liên hệ sao? | Email, số điện thoại, GitHub, LinkedIn, CV |
 
 ## Công nghệ
 
-![](https://img.shields.io/badge/{Công_nghệ_1}-2F6B3F?style=flat-square)
-![](https://img.shields.io/badge/{Công_nghệ_2}-5BAA6A?style=flat-square)
+![](https://img.shields.io/badge/HTML_·_CSS_·_JavaScript-2F6B3F?style=flat-square)
+![](https://img.shields.io/badge/không_framework-5BAA6A?style=flat-square)
 ![](https://img.shields.io/badge/đăng_trên-GitHub_Pages-8CCB8F?style=flat-square&labelColor=2F6B3F)
 
 ## Mã nguồn
@@ -48,7 +49,7 @@ Website do mình tự thiết kế và viết code. Mã nguồn nằm ở nhánh
 
 | Ngày | Thay đổi |
 |---|---|
-| {dd/mm/yyyy} | {…} |
+| 09/12/2026 | Bản khung đầu tiên lên GitHub Pages |
 
 ---
 
