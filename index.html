@@ -24,7 +24,6 @@
         <li><a href="#dang-hoc-gi">Kiến thức</a></li>
         <li><a href="#da-lam-gi">Projects</a></li>
         <li><a href="#hanh-trinh">Hành trình</a></li>
-        <li><a href="#tuan-nay">Lịch</a></li>
       </ul>
       <a class="btn btn--secondary btn--small" href="#lien-he">Liên hệ</a>
     </nav>
@@ -61,16 +60,16 @@
     <section class="block container" id="dang-hoc-gi" aria-labelledby="hoc-title">
       <div class="block-head">
         <h2 id="hoc-title">Đang học gì?</h2>
-        <p class="standfirst">Năm mảng, đi từ mạng nền tảng tới hạ tầng cloud. Mỗi mảng có tài liệu mình tự tóm tắt.</p>
+        <p class="standfirst">Các mảng mình đang học, đi từ mạng nền tảng tới hạ tầng cloud. Mỗi mảng có tài liệu tự tóm tắt.</p>
       </div>
       <ul class="rows">
         <li class="row">
           <details class="topic">
             <summary>
               <span class="row-title">CCNA</span>
-              <span class="row-text">Theo khoá Jeremy’s IT Lab: 12 chuyên đề, từ nền tảng mạng tới tự động hoá. Bấm để xem.</span>
+              <span class="row-text">Theo khoá Jeremy’s IT Lab, từ nền tảng mạng tới tự động hoá. Bấm để xem các chuyên đề.</span>
             </summary>
-            <ol class="topics">
+            <ul class="topics">
               <li>Nền tảng mạng</li>
               <li>Ethernet và IPv4</li>
               <li>Định tuyến và subnetting</li>
@@ -83,7 +82,7 @@
               <li>Mạng không dây</li>
               <li>Tự động hoá mạng</li>
               <li>Mega Lab</li>
-            </ol>
+            </ul>
           </details>
           <a class="row-link" href="https://github.com/duckluyencode/Duck-course/tree/main/courses/ccna">Tài liệu</a>
         </li>
@@ -160,85 +159,57 @@
     <section class="block container" id="hanh-trinh" aria-labelledby="ht-title">
       <div class="block-head">
         <h2 id="ht-title">Hành trình tới giờ?</h2>
-        <p class="standfirst">Ngắn thôi, vì mới bắt đầu. Mốc mới nhất ở trên cùng.</p>
+        <p class="standfirst">Những mốc chính, mới nhất ở trên.</p>
       </div>
       <ol class="log" reversed>
         <li class="log-entry">
           <time class="log-date" datetime="2026-12">12/2026</time>
-          <p class="log-text">Đưa Tripzy vào repo, bắt đầu dựng lại TripFair theo Clean Architecture.</p>
+          <p class="log-text">Bắt đầu Tripzy</p>
         </li>
         <li class="log-entry">
           <time class="log-date" datetime="2026-08">08/2026</time>
-          <p class="log-text">Mở Duck Course trên GitHub, cất tài liệu CCNA đầu tiên.</p>
+          <p class="log-text">Mở Duck Course</p>
         </li>
         <li class="log-entry">
           <span class="log-date"><span class="fill">năm</span></span>
-          <p class="log-text">Vào UIT, khoá K19, ngành Mạng máy tính &amp; Truyền thông dữ liệu.</p>
+          <p class="log-text">Vào UIT</p>
         </li>
       </ol>
     </section>
-    <!-- Tuần này Đức làm gì? Lịch vẽ từ data/events.json (cách thêm hoạt động: xem README.md). -->
-    <section class="well" id="tuan-nay" aria-labelledby="lich-title">
-      <div class="container">
-        <div class="block-head">
-          <h2 id="lich-title">Tuần này Đức làm gì?</h2>
-          <p class="standfirst">Học, lab và project, ghi theo từng khung giờ.</p>
-        </div>
-        <div class="cal-bar" hidden>
-          <div class="cal-views" role="group" aria-label="Kiểu xem">
-            <button class="btn btn--secondary btn--small" type="button" data-view="week" aria-pressed="true">Tuần</button>
-            <button class="btn btn--secondary btn--small" type="button" data-view="month" aria-pressed="false">Tháng</button>
-          </div>
-          <p class="cal-range" id="cal-range" aria-live="polite"></p>
-          <div class="cal-nav">
-            <button class="btn btn--secondary btn--small" type="button" data-step="-1">Trước</button>
-            <button class="btn btn--secondary btn--small" type="button" data-step="0">Hôm nay</button>
-            <button class="btn btn--secondary btn--small" type="button" data-step="1">Sau</button>
-          </div>
-        </div>
-        <div class="cal" id="cal"></div>
-        <p class="cal-empty" id="cal-empty" hidden>Khoảng này chưa có hoạt động nào được ghi.</p>
-        <ul class="cal-legend" hidden>
-          <li class="ev--hoc">Học</li><li class="ev--lab">Lab</li><li class="ev--project">Project</li><li class="ev--su-kien">Sự kiện</li>
-        </ul>
-        <noscript><p class="cal-empty">Lịch cần JavaScript để hiển thị. Dữ liệu gốc nằm ở <a href="data/events.json">data/events.json</a>.</p></noscript>
-      </div>
-    </section>
-    <!-- Ở đâu, liên hệ sao? Có link thì thay ô trống bằng <a href="…">…</a>. -->
-    <section class="ink-band" id="lien-he" aria-labelledby="lh-title">
-      <div class="container">
-        <div class="block-head">
-          <h2 id="lh-title">Ở đâu, liên hệ sao?</h2>
-          <p class="standfirst">TP. Hồ Chí Minh, đang học ở UIT. Cần người tập làm hạ tầng thì cứ nhắn.</p>
-        </div>
-        <dl class="contact">
-          <div class="contact-row"><dt>Email</dt><dd><span class="fill">email của bạn</span></dd></div>
-          <div class="contact-row"><dt>LinkedIn</dt><dd class="is-empty">Đang tạo.</dd></div>
-          <div class="contact-row"><dt>GitHub</dt><dd><a href="https://github.com/duckluyencode">github.com/duckluyencode</a></dd></div>
-          <div class="contact-row"><dt>CV</dt>
-            <dd>
-              <ul class="cv-list">
-                <li>Cloud Engineer <span class="is-empty">đang chuẩn bị</span></li>
-                <li>System Engineer <span class="is-empty">đang chuẩn bị</span></li>
-                <li>Infrastructure Engineer <span class="is-empty">đang chuẩn bị</span></li>
-              </ul>
-            </dd>
-          </div>
-        </dl>
-      </div>
-    </section>
   </main>
 
-  <!-- Lời kết như cuối thư. Mỗi lần cập nhật website thì sửa ngày ở thẻ <time>. -->
-  <footer class="letter-close container" id="loi-ket">
-    <p class="close-line">Cảm ơn bạn đã đọc tới đây. Hẹn gặp ở lần cập nhật sau.</p>
-    <p class="signature">Đức</p>
-    <p class="colophon">Cập nhật lần cuối <time datetime="2026-12-09">09/12/2026</time>. Mã nguồn trên <a href="https://github.com/duckluyencode/Duck-course/tree/personal-website">GitHub</a>.</p>
+  <!-- Liên hệ, cuối trang. Có thông tin thì thay ô trống:
+       email: <a href="mailto:ten@vidu.com">ten@vidu.com</a>
+       số điện thoại: <a href="tel:+84901234567">090 123 4567</a>
+       thêm tài khoản: chép một dòng, vd. <div class="contact-row"><dt>Facebook</dt><dd><a href="…">…</a></dd></div>
+       Mỗi lần cập nhật website thì sửa ngày ở thẻ <time>. -->
+  <footer class="ink-band" id="lien-he" aria-labelledby="lh-title">
+    <div class="container">
+      <div class="block-head">
+        <h2 id="lh-title">Ở đâu, liên hệ sao?</h2>
+        <p class="standfirst">TP. Hồ Chí Minh, đang học ở UIT. Cần người tập làm hạ tầng thì cứ nhắn.</p>
+      </div>
+      <dl class="contact">
+        <div class="contact-row"><dt>Email</dt><dd><span class="fill">email của bạn</span></dd></div>
+        <div class="contact-row"><dt>Số điện thoại</dt><dd><span class="fill">số điện thoại</span></dd></div>
+        <div class="contact-row"><dt>GitHub</dt><dd><a href="https://github.com/duckluyencode">github.com/duckluyencode</a></dd></div>
+        <div class="contact-row"><dt>LinkedIn</dt><dd class="is-empty">Đang tạo.</dd></div>
+        <div class="contact-row"><dt>CV</dt>
+          <dd>
+            <ul class="cv-list">
+              <li>Cloud Engineer <span class="is-empty">đang chuẩn bị</span></li>
+              <li>System Engineer <span class="is-empty">đang chuẩn bị</span></li>
+              <li>Infrastructure Engineer <span class="is-empty">đang chuẩn bị</span></li>
+            </ul>
+          </dd>
+        </div>
+      </dl>
+      <p class="colophon">Cập nhật lần cuối <time datetime="2026-12-09">09/12/2026</time>. Mã nguồn trên <a href="https://github.com/duckluyencode/Duck-course/tree/personal-website">GitHub</a>.</p>
+    </div>
   </footer>
 
   <script>window.hallmarkSlots = (m) => { for (const [k, v] of Object.entries(m)) { const s = document.querySelector(`[data-slot="${k}"]`); if (!s) continue; const im = new Image(); im.src = typeof v === 'string' ? v : v.src; im.alt = (typeof v === 'object' && v.alt) || s.dataset.alt || ''; s.querySelectorAll(':scope > img').forEach((o) => o.remove()); s.prepend(im); } };
 document.querySelectorAll('[data-slot] img').forEach((i) => { if (i.complete && !i.naturalWidth) i.remove(); else i.addEventListener('error', () => i.remove(), { once: true }); });</script>
   <script src="assets/js/main.js" defer></script>
-  <script src="assets/js/calendar.js" defer></script>
 </body>
 </html>

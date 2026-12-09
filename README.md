@@ -13,37 +13,21 @@ Nhật ký công việc, viết bằng HTML, CSS và JavaScript thuần. Không 
 │   │   ├── base.css      ← quy tắc nền chung, không cần sửa
 │   │   └── site.css      ← giao diện riêng của từng mục
 │   ├── js/
-│   │   ├── main.js       ← thanh menu tự thu gọn
-│   │   └── calendar.js   ← vẽ lịch từ data/events.json
+│   │   └── main.js       ← thanh menu tự thu gọn
 │   └── img/              ← ảnh đại diện, ảnh project
-├── data/
-│   └── events.json       ← hoạt động trên lịch
 ├── CAN-BO-SUNG.md        ← danh sách những gì còn thiếu
 └── .nojekyll             ← để GitHub Pages phục vụ file y nguyên
 ```
 
 ## Cập nhật nội dung
 
-- **Kiến thức, project, thành tích, hành trình, liên hệ:** sửa thẳng trong `index.html`. Mỗi mục có ghi chú mẫu để chép thêm một dòng.
-- **Ô trống** là phần tử có `data-slot`. Có tư liệu thì thay vào, rồi gạch mục tương ứng trong `CAN-BO-SUNG.md`.
-- **Lịch:** thêm một phần tử vào `data/events.json`:
-
-```json
-{
-  "title": "Lab OSPF nhiều vùng",
-  "start": "2026-12-03T19:00",
-  "end": "2026-12-03T21:00",
-  "loai": "lab",
-  "ghi_chu": "Packet Tracer, chuyên đề 05",
-  "link": ""
-}
-```
-
-`loai` là một trong: `hoc`, `lab`, `project`, `su-kien`. Giờ theo múi giờ Việt Nam.
+- Mọi nội dung nằm trong `index.html`. Mỗi mục có ghi chú mẫu để chép thêm một dòng.
+- Ô trống có viền đứt nét (`class="fill"`) hoặc chữ nghiêng xám là chỗ còn thiếu. Có tư liệu thì thay vào, rồi gạch mục tương ứng trong `CAN-BO-SUNG.md`.
+- Mỗi lần sửa, đổi ngày "Cập nhật lần cuối" ở cuối trang.
 
 ## Xem trên máy
 
-Lịch đọc file JSON, nên cần mở qua một máy chủ nhỏ thay vì bấm đúp `index.html`:
+Bấm đúp `index.html` là xem được. Hoặc chạy máy chủ nhỏ:
 
 ```bash
 python -m http.server 8000
