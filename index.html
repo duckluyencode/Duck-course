@@ -1,0 +1,244 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Đỗ Duy Đức · Nhật ký công việc</title>
+  <meta name="description" content="Nhật ký công việc của Đỗ Duy Đức, sinh viên Mạng máy tính & Truyền thông dữ liệu, UIT.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,500..800&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;1,8..60,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/site.css">
+</head>
+<body>
+  <a class="skip" href="#main">Bỏ qua menu</a>
+
+  <!-- Dòng thông báo + thanh menu. Cuộn xuống thì dòng thông báo thu lên, thanh menu ở lại. -->
+  <header class="site-header" id="dau-trang">
+    <p class="notice">
+      <span class="container">Nhật ký công việc, đang được viết dần.<span class="notice-more"> Mã nguồn nằm <a href="https://github.com/duckluyencode/Duck-course/tree/personal-website">trên GitHub</a>.</span></span>
+    </p>
+    <nav class="bar container" aria-label="Chính">
+      <a class="wordmark" href="#mo-dau">Đỗ Duy Đức</a>
+      <ul class="bar-links">
+        <li><a href="#dang-hoc-gi">Kiến thức</a></li>
+        <li><a href="#da-lam-gi">Projects</a></li>
+        <li><a href="#hanh-trinh">Hành trình</a></li>
+        <li><a href="#tuan-nay">Lịch</a></li>
+      </ul>
+      <a class="btn btn--secondary btn--small" href="#lien-he">Liên hệ</a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <!-- Mở đầu (Ledge): lộ trình ở khoảng trên, tiêu đề nằm ở đáy màn hình. -->
+    <section class="hero container" id="mo-dau" aria-labelledby="hero-title">
+      <ol class="route" aria-label="Lộ trình nghề nghiệp">
+        <li class="route-row is-now">
+          <span class="route-num">00</span>
+          <span class="route-name">Sinh viên K19, UIT</span>
+          <span class="tag">đang ở đây</span>
+        </li>
+        <li class="route-row"><span class="route-num">01</span><span class="route-name">Intern NOC</span></li>
+        <li class="route-row"><span class="route-num">02</span><span class="route-name">System Administrator, Network Engineer</span></li>
+        <li class="route-row"><span class="route-num">03</span><span class="route-name">Cloud Engineer</span></li>
+        <li class="route-row"><span class="route-num">04</span><span class="route-name">Senior Cloud, Infrastructure Engineer</span></li>
+        <li class="route-row"><span class="route-num">05</span><span class="route-name">Cloud, Infrastructure Architect</span></li>
+      </ol>
+
+      <div class="hero-foot">
+        <h1 id="hero-title">Chào, mình là Đức.</h1>
+        <p class="lead">Sinh viên mạng máy tính, đang tập làm kỹ sư hạ tầng.</p>
+        <div class="actions">
+          <a class="btn btn--primary" href="#lien-he">Liên hệ với mình</a>
+          <a class="btn btn--secondary" href="#hanh-trinh">Xem hành trình</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Bước 7: mỗi mục là một câu hỏi. Nội dung viết thẳng trong HTML để đọc được cả khi tắt JavaScript. -->
+    <!-- Đang học gì? Thêm một mảng: chép một <li class="row"> rồi sửa chữ và link. -->
+    <section class="block container" id="dang-hoc-gi" aria-labelledby="hoc-title">
+      <div class="block-head">
+        <h2 id="hoc-title">Đang học gì?</h2>
+        <p class="standfirst">Năm mảng, đi từ mạng nền tảng tới hạ tầng cloud. Mỗi mảng có tài liệu mình tự tóm tắt.</p>
+      </div>
+      <ul class="rows">
+        <li class="row">
+          <details class="topic">
+            <summary>
+              <span class="row-title">CCNA</span>
+              <span class="row-text">Theo khoá Jeremy’s IT Lab: 12 chuyên đề, từ nền tảng mạng tới tự động hoá. Bấm để xem.</span>
+            </summary>
+            <ol class="topics">
+              <li>Nền tảng mạng</li>
+              <li>Ethernet và IPv4</li>
+              <li>Định tuyến và subnetting</li>
+              <li>VLAN, STP và EtherChannel</li>
+              <li>Định tuyến động</li>
+              <li>TCP/UDP và IPv6</li>
+              <li>Dịch vụ IP</li>
+              <li>Bảo mật</li>
+              <li>Kiến trúc, ảo hoá và cloud</li>
+              <li>Mạng không dây</li>
+              <li>Tự động hoá mạng</li>
+              <li>Mega Lab</li>
+            </ol>
+          </details>
+          <a class="row-link" href="https://github.com/duckluyencode/Duck-course/tree/main/courses/ccna">Tài liệu</a>
+        </li>
+        <li class="row">
+          <span class="row-title">OpenStack</span>
+          <span class="row-text is-empty">Tóm tắt đang viết.</span>
+          <a class="row-link" href="https://github.com/duckluyencode/Duck-course/tree/main/courses/openstack">Tài liệu</a>
+        </li>
+        <li class="row">
+          <span class="row-title">Network Design</span>
+          <span class="row-text is-empty">Tóm tắt đang viết.</span>
+          <a class="row-link" href="https://github.com/duckluyencode/Duck-course/tree/main/courses/network-design">Tài liệu</a>
+        </li>
+        <li class="row">
+          <span class="row-title">Linux</span>
+          <span class="row-text is-empty">Tóm tắt đang viết.</span>
+          <a class="row-link" href="https://github.com/duckluyencode/Duck-course/tree/main/courses/linux">Tài liệu</a>
+        </li>
+        <li class="row">
+          <span class="row-title">Lập trình</span>
+          <span class="row-text is-empty">Tóm tắt đang viết.</span>
+          <a class="row-link" href="https://github.com/duckluyencode/Duck-course/tree/main/courses/lap-trinh">Tài liệu</a>
+        </li>
+      </ul>
+    </section>
+
+    <!-- Đã làm được gì? Project mở rộng thành case; project khác thêm vào .rows bên dưới. -->
+    <section class="block container" id="da-lam-gi" aria-labelledby="lam-title">
+      <div class="block-head">
+        <h2 id="lam-title">Đã làm được gì?</h2>
+        <p class="standfirst">Project tự build, làm lại từ đầu cho tới khi hiểu từng tầng.</p>
+      </div>
+      <article class="case" aria-labelledby="tripzy-title">
+        <h3 id="tripzy-title">Tripzy</h3>
+        <p class="case-lead">App Android dựng lại từ TripFair theo Clean Architecture.</p>
+        <table class="spec">
+          <caption class="visually-hidden">Thông số Tripzy</caption>
+          <tbody>
+            <tr><th scope="row">Nền tảng</th><td>Android, từ API 26</td></tr>
+            <tr><th scope="row">Ngôn ngữ</th><td>Kotlin</td></tr>
+            <tr><th scope="row">Giao diện</th><td>Jetpack Compose, Material 3</td></tr>
+            <tr><th scope="row">Kiến trúc</th><td>Clean Architecture: ui, domain, data, core</td></tr>
+            <tr><th scope="row">Mã nguồn</th><td><a href="https://github.com/duckluyencode/Duck-course/tree/main/projects/Tripzy">projects/Tripzy trên GitHub</a></td></tr>
+          </tbody>
+        </table>
+        <!-- Có ảnh thì thêm vào trong figure: <img src="assets/img/tripzy.png" alt="Màn hình chính của Tripzy"> -->
+        <figure class="case-shot" data-slot="tripzy-shot" data-alt="Màn hình chính của Tripzy">
+          <figcaption data-keep>Ảnh chụp màn hình Tripzy, tỉ lệ 16:9, đặt tại assets/img/tripzy.png</figcaption>
+        </figure>
+      </article>
+      <ul class="rows rows--more">
+        <li class="row"><span class="row-title">Project tiếp theo</span><span class="row-text is-empty">Chưa có, sẽ thêm khi làm xong.</span></li>
+      </ul>
+    </section>
+    <!-- Có thành tích gì? Có thành tích thì xoá dòng "Chưa có…", thêm một <tr> mỗi thành tích:
+         <tr><td>Tên thành tích</td><td class="num">2027</td><td>Đơn vị tổ chức</td><td><a href="…">Xem</a></td></tr> -->
+    <section class="block container" id="thanh-tich" aria-labelledby="tt-title">
+      <div class="block-head">
+        <h2 id="tt-title">Có thành tích gì?</h2>
+        <p class="standfirst">Chưa có gì để khoe. Bảng này để sẵn, có là ghi vào.</p>
+      </div>
+      <table class="ledger">
+        <caption class="visually-hidden">Thành tích</caption>
+        <thead>
+          <tr><th scope="col">Thành tích</th><th scope="col">Năm</th><th scope="col">Đơn vị tổ chức</th><th scope="col">Minh chứng</th></tr>
+        </thead>
+        <tbody>
+          <tr><td class="is-empty" colspan="4">Chưa có thành tích nào được ghi.</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <!-- Hành trình tới giờ? Mốc mới nhất ở trên. Thêm một mốc: chép một <li class="log-entry">. -->
+    <section class="block container" id="hanh-trinh" aria-labelledby="ht-title">
+      <div class="block-head">
+        <h2 id="ht-title">Hành trình tới giờ?</h2>
+        <p class="standfirst">Ngắn thôi, vì mới bắt đầu. Mốc mới nhất ở trên cùng.</p>
+      </div>
+      <ol class="log" reversed>
+        <li class="log-entry">
+          <time class="log-date" datetime="2026-12">12/2026</time>
+          <p class="log-text">Đưa Tripzy vào repo, bắt đầu dựng lại TripFair theo Clean Architecture.</p>
+        </li>
+        <li class="log-entry">
+          <time class="log-date" datetime="2026-08">08/2026</time>
+          <p class="log-text">Mở Duck Course trên GitHub, cất tài liệu CCNA đầu tiên.</p>
+        </li>
+        <li class="log-entry">
+          <span class="log-date"><span class="fill">năm</span></span>
+          <p class="log-text">Vào UIT, khoá K19, ngành Mạng máy tính &amp; Truyền thông dữ liệu.</p>
+        </li>
+      </ol>
+    </section>
+    <!-- Tuần này Đức làm gì? Lịch vẽ từ data/events.json (cách thêm hoạt động: xem README.md). -->
+    <section class="well" id="tuan-nay" aria-labelledby="lich-title">
+      <div class="container">
+        <div class="block-head">
+          <h2 id="lich-title">Tuần này Đức làm gì?</h2>
+          <p class="standfirst">Học, lab và project, ghi theo từng khung giờ.</p>
+        </div>
+        <div class="cal-bar" hidden>
+          <div class="cal-views" role="group" aria-label="Kiểu xem">
+            <button class="btn btn--secondary btn--small" type="button" data-view="week" aria-pressed="true">Tuần</button>
+            <button class="btn btn--secondary btn--small" type="button" data-view="month" aria-pressed="false">Tháng</button>
+          </div>
+          <p class="cal-range" id="cal-range" aria-live="polite"></p>
+          <div class="cal-nav">
+            <button class="btn btn--secondary btn--small" type="button" data-step="-1">Trước</button>
+            <button class="btn btn--secondary btn--small" type="button" data-step="0">Hôm nay</button>
+            <button class="btn btn--secondary btn--small" type="button" data-step="1">Sau</button>
+          </div>
+        </div>
+        <div class="cal" id="cal"></div>
+        <p class="cal-empty" id="cal-empty" hidden>Khoảng này chưa có hoạt động nào được ghi.</p>
+        <ul class="cal-legend" hidden>
+          <li class="ev--hoc">Học</li><li class="ev--lab">Lab</li><li class="ev--project">Project</li><li class="ev--su-kien">Sự kiện</li>
+        </ul>
+        <noscript><p class="cal-empty">Lịch cần JavaScript để hiển thị. Dữ liệu gốc nằm ở <a href="data/events.json">data/events.json</a>.</p></noscript>
+      </div>
+    </section>
+    <!-- Ở đâu, liên hệ sao? Có link thì thay ô trống bằng <a href="…">…</a>. -->
+    <section class="ink-band" id="lien-he" aria-labelledby="lh-title">
+      <div class="container">
+        <div class="block-head">
+          <h2 id="lh-title">Ở đâu, liên hệ sao?</h2>
+          <p class="standfirst">TP. Hồ Chí Minh, đang học ở UIT. Cần người tập làm hạ tầng thì cứ nhắn.</p>
+        </div>
+        <dl class="contact">
+          <div class="contact-row"><dt>Email</dt><dd><span class="fill">email của bạn</span></dd></div>
+          <div class="contact-row"><dt>LinkedIn</dt><dd class="is-empty">Đang tạo.</dd></div>
+          <div class="contact-row"><dt>GitHub</dt><dd><a href="https://github.com/duckluyencode">github.com/duckluyencode</a></dd></div>
+          <div class="contact-row"><dt>CV</dt>
+            <dd>
+              <ul class="cv-list">
+                <li>Cloud Engineer <span class="is-empty">đang chuẩn bị</span></li>
+                <li>System Engineer <span class="is-empty">đang chuẩn bị</span></li>
+                <li>Infrastructure Engineer <span class="is-empty">đang chuẩn bị</span></li>
+              </ul>
+            </dd>
+          </div>
+        </dl>
+      </div>
+    </section>
+  </main>
+
+  <!-- Lời kết như cuối thư. Mỗi lần cập nhật website thì sửa ngày ở thẻ <time>. -->
+  <footer class="letter-close container" id="loi-ket">
+    <p class="close-line">Cảm ơn bạn đã đọc tới đây. Hẹn gặp ở lần cập nhật sau.</p>
+    <p class="signature">Đức</p>
+    <p class="colophon">Cập nhật lần cuối <time datetime="2026-12-09">09/12/2026</time>. Mã nguồn trên <a href="https://github.com/duckluyencode/Duck-course/tree/personal-website">GitHub</a>.</p>
+  </footer>
+
+  <script>window.hallmarkSlots = (m) => { for (const [k, v] of Object.entries(m)) { const s = document.querySelector(`[data-slot="${k}"]`); if (!s) continue; const im = new Image(); im.src = typeof v === 'string' ? v : v.src; im.alt = (typeof v === 'object' && v.alt) || s.dataset.alt || ''; s.querySelectorAll(':scope > img').forEach((o) => o.remove()); s.prepend(im); } };
+document.querySelectorAll('[data-slot] img').forEach((i) => { if (i.complete && !i.naturalWidth) i.remove(); else i.addEventListener('error', () => i.remove(), { once: true }); });</script>
+  <script src="assets/js/main.js" defer></script>
+  <script src="assets/js/calendar.js" defer></script>
+</body>
+</html>
