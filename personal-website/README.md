@@ -40,10 +40,11 @@ Website do mình tự thiết kế và viết code. Mã nguồn nằm ở nhánh
 
 | Màu | Mã | Dùng cho |
 |---|---|---|
-| Xanh lá đậm | `#2F6B3F` | Tiêu đề, chữ nhấn |
-| Xanh lá sen | `#5BAA6A` | Màu chính, nút, link |
-| Vàng vịt con | `#FFD84D` | Điểm nhấn, linh vật |
-| Kem | `#FFF8E1` | Nền |
+| Xanh đêm | `#102245` | Nền |
+| Xanh băng | `#EAF3FA` | Chữ, nút chính, dải liên hệ |
+| Xanh dương nhạt | `#91B2CF` | Chữ phụ |
+| Cam mỏ vịt | `#EFA555` | Điểm nhấn |
+| Vàng vịt | `#FFD84F` | Linh vật |
 
 ## Nhật ký cập nhật
 
