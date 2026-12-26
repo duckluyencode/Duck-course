@@ -2,8 +2,8 @@
 
 # 03 · Định tuyến & Subnetting
 
-![](https://img.shields.io/badge/khoá-CCNA-5BAA6A?style=flat-square)
-![](https://img.shields.io/badge/Jeremy's_IT_Lab-ngày_11--15-FFD84D?style=flat-square&labelColor=2F6B3F)
+![](https://img.shields.io/badge/khoá-CCNA-3E7CC2?style=flat-square)
+![](https://img.shields.io/badge/Jeremy's_IT_Lab-ngày_11--15-FFD84F?style=flat-square&labelColor=14264A)
 
 > [!TIP]
 > **Nội dung:** Định tuyến cơ bản, static route, đường đi gói tin, subnetting/VLSM.

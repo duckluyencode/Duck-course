@@ -6,7 +6,7 @@
 
 # Personal Website
 
-<a href="https://duckluyencode.github.io/Duck-course/"><img src="https://img.shields.io/badge/ghé_thăm-duckluyencode.github.io%2FDuck--course-5BAA6A?style=for-the-badge&labelColor=2F6B3F" alt="Ghé thăm website"></a>
+<a href="https://duckluyencode.github.io/Duck-course/"><img src="https://img.shields.io/badge/ghé_thăm-duckluyencode.github.io%2FDuck--course-3E7CC2?style=for-the-badge&labelColor=14264A" alt="Ghé thăm website"></a>
 
 > [!NOTE]
 > Nhật ký công việc: mình là ai, đang học gì, đã làm gì, và cách liên hệ.
@@ -28,9 +28,9 @@
 
 ## Công nghệ
 
-![](https://img.shields.io/badge/HTML_·_CSS_·_JavaScript-2F6B3F?style=flat-square)
-![](https://img.shields.io/badge/không_framework-5BAA6A?style=flat-square)
-![](https://img.shields.io/badge/đăng_trên-GitHub_Pages-8CCB8F?style=flat-square&labelColor=2F6B3F)
+![](https://img.shields.io/badge/HTML_·_CSS_·_JavaScript-14264A?style=flat-square)
+![](https://img.shields.io/badge/không_framework-3E7CC2?style=flat-square)
+![](https://img.shields.io/badge/đăng_trên-GitHub_Pages-91C4EA?style=flat-square&labelColor=14264A)
 
 ## Mã nguồn
 

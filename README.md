@@ -3,8 +3,8 @@
 </p>
 
 <p align="center">
-  <a href="https://duckluyencode.github.io/Duck-course/"><img src="https://img.shields.io/badge/Personal_Website-ghé_thăm-5BAA6A?style=for-the-badge&labelColor=2F6B3F" alt="Personal website"></a>
-  <a href="{https://linkedin.com/in/...}"><img src="https://img.shields.io/badge/LinkedIn-kết_nối-8CCB8F?style=for-the-badge&labelColor=2F6B3F" alt="LinkedIn"></a>
+  <a href="https://duckluyencode.github.io/Duck-course/"><img src="https://img.shields.io/badge/Personal_Website-ghé_thăm-3E7CC2?style=for-the-badge&labelColor=14264A" alt="Personal website"></a>
+  <a href="{https://linkedin.com/in/...}"><img src="https://img.shields.io/badge/LinkedIn-kết_nối-91C4EA?style=for-the-badge&labelColor=14264A" alt="LinkedIn"></a>
 </p>
 
 ## Xin chào, mình là Đỗ Duy Đức
@@ -28,7 +28,7 @@ Mình là Đỗ Duy Đức, sinh viên K19 ngành Mạng máy tính & Truyền t
   - Xem trước trước khi push: dán đoạn script vào https://mermaid.live
 -->
 ```mermaid
-%%{init: {'theme':'base','fontFamily':'Verdana,Arial,sans-serif','themeVariables':{'primaryColor':'#FFE680','primaryTextColor':'#3A2418','primaryBorderColor':'#6B4423','lineColor':'#5BAA6A','cScale0':'#FFE680','cScale1':'#C8E6C9','cScale2':'#FFF1A6','cScale3':'#A5D6A7','cScale4':'#FFD650','cScale5':'#C5E1A5','cScale6':'#FFE680','cScale7':'#A5D6A7','cScale8':'#FFF1A6','cScale9':'#C8E6C9','cScale10':'#FFD650','cScale11':'#DCEDC8'}}}%%
+%%{init: {'theme':'base','fontFamily':'Verdana,Arial,sans-serif','themeVariables':{'primaryColor':'#FFD84F','git0':'#FFD84F','gitBranchLabel0':'#14264A','primaryTextColor':'#14264A','primaryBorderColor':'#14264A','lineColor':'#3E7CC2','cScale0':'#A9D6F3','cScale1':'#8FC7EE','cScale2':'#BFE1F6','cScale3':'#7DB8E6','cScale4':'#A9D6F3','cScale5':'#8FC7EE','cScale6':'#BFE1F6','cScale7':'#7DB8E6','cScale8':'#A9D6F3','cScale9':'#8FC7EE','cScale10':'#BFE1F6','cScale11':'#7DB8E6'}}}%%
 mindmap
   root((Duck Pond Lab))
     CCNA
@@ -59,7 +59,7 @@ mindmap
 
 <a href="projects/Tripzy/"><img src="projects/Tripzy/docs/cover.png" alt="Ảnh bìa Tripzy" width="100%"></a>
 
-{Một câu: project giải quyết vấn đề gì.} &nbsp; ![](https://img.shields.io/badge/Android-Kotlin_·_Compose-5BAA6A?style=flat-square)
+{Một câu: project giải quyết vấn đề gì.} &nbsp; ![](https://img.shields.io/badge/Android-Kotlin_·_Compose-3E7CC2?style=flat-square)
 
 Xem tất cả: [projects/](projects/)
 

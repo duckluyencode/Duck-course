@@ -2,8 +2,8 @@
 
 # CCNA 200-301
 
-![](https://img.shields.io/badge/nguồn-Jeremy's_IT_Lab-5BAA6A?style=flat-square)
-![](https://img.shields.io/badge/nguồn-UIT-8CCB8F?style=flat-square&labelColor=2F6B3F)
+![](https://img.shields.io/badge/nguồn-Jeremy's_IT_Lab-3E7CC2?style=flat-square)
+![](https://img.shields.io/badge/nguồn-UIT-91C4EA?style=flat-square&labelColor=14264A)
 
 > [!NOTE]
 > Kiến thức mạng nền tảng theo đề thi Cisco CCNA 200-301 v1.1, chia 12 chuyên đề theo khoá học của Jeremy's IT Lab.

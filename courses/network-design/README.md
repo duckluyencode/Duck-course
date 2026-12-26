@@ -2,7 +2,7 @@
 
 # Network Design
 
-![](https://img.shields.io/badge/nguồn-{Nguồn}-5BAA6A?style=flat-square)
+![](https://img.shields.io/badge/nguồn-{Nguồn}-3E7CC2?style=flat-square)
 
 > [!NOTE]
 > {Một câu: khoá này gồm những kiến thức gì.}

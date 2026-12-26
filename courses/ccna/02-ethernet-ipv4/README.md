@@ -2,8 +2,8 @@
 
 # 02 · Ethernet & IPv4
 
-![](https://img.shields.io/badge/khoá-CCNA-5BAA6A?style=flat-square)
-![](https://img.shields.io/badge/Jeremy's_IT_Lab-ngày_5--10-FFD84D?style=flat-square&labelColor=2F6B3F)
+![](https://img.shields.io/badge/khoá-CCNA-3E7CC2?style=flat-square)
+![](https://img.shields.io/badge/Jeremy's_IT_Lab-ngày_5--10-FFD84F?style=flat-square&labelColor=14264A)
 
 > [!TIP]
 > **Nội dung:** Chuyển mạch Ethernet, địa chỉ IPv4, cổng switch, IPv4 header.

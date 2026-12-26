@@ -32,7 +32,7 @@
 ## Kiến trúc
 
 ```mermaid
-%%{init: {'theme':'base','themeVariables':{'primaryColor':'#FFF8E1','primaryBorderColor':'#5BAA6A','primaryTextColor':'#2F6B3F','lineColor':'#5BAA6A','secondaryColor':'#FFD84D','tertiaryColor':'#E8F5E9'}}}%%
+%%{init: {'theme':'base','themeVariables':{'primaryColor':'#EAF3FA','primaryBorderColor':'#3E7CC2','primaryTextColor':'#14264A','lineColor':'#3E7CC2','secondaryColor':'#FFD84F','tertiaryColor':'#BFE1F6'}}}%%
 flowchart LR
     U["{Người dùng}"] --> F["{Frontend}"] --> B["{Backend}"] --> D[("{Cơ sở dữ liệu}")]
 ```
@@ -41,10 +41,10 @@ flowchart LR
 
 | Phần | Công nghệ |
 |---|---|
-| Nền tảng | ![](https://img.shields.io/badge/Android-minSdk_26-2F6B3F?style=flat-square) |
-| Ngôn ngữ | ![](https://img.shields.io/badge/Kotlin-5BAA6A?style=flat-square) |
-| Giao diện | ![](https://img.shields.io/badge/Jetpack_Compose-Material_3-8CCB8F?style=flat-square&labelColor=2F6B3F) |
-| Build | ![](https://img.shields.io/badge/Gradle-Kotlin_DSL-2F6B3F?style=flat-square) |
+| Nền tảng | ![](https://img.shields.io/badge/Android-minSdk_26-14264A?style=flat-square) |
+| Ngôn ngữ | ![](https://img.shields.io/badge/Kotlin-3E7CC2?style=flat-square) |
+| Giao diện | ![](https://img.shields.io/badge/Jetpack_Compose-Material_3-91C4EA?style=flat-square&labelColor=14264A) |
+| Build | ![](https://img.shields.io/badge/Gradle-Kotlin_DSL-14264A?style=flat-square) |
 
 ## Cơ sở lý thuyết
 

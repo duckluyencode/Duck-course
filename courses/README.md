@@ -2,7 +2,7 @@
 
 # Khoá học
 
-![](https://img.shields.io/badge/số_khoá-5-5BAA6A?style=flat-square)
+![](https://img.shields.io/badge/số_khoá-5-3E7CC2?style=flat-square)
 
 <!-- 1–2 câu: bạn học theo cách nào, vì sao lưu lại ở đây. -->
 {Giới thiệu ngắn.}
