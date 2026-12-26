@@ -26,4 +26,4 @@ Có tư liệu thì thay vào chỗ tương ứng trong `index.html`, rồi đá
 - [ ] Kiểm tra lại hai mốc 08/2026 và 12/2026 (lấy từ lịch sử Git, có thể sớm hơn thực tế)
 
 ## Hình ảnh
-- [ ] Ảnh đại diện (vuông, tối thiểu 800 × 800, ánh sáng tự nhiên) → `assets/img/`, nếu muốn thêm vào phần mở đầu
+- [x] Ảnh đại diện ở phần mở đầu: `assets/img/duck.webp`
